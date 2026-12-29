@@ -31,6 +31,16 @@ The large gear sits on the motor shaft. A [bearing at the rear](media/rear-beari
 | Supply voltage setting | 12 V DC |
 | Supply current limit | 3 A |
 
+## 3D models
+
+Open the 3MF files in a compatible slicer to inspect each part and check the print settings for your printer.
+
+| Part | Model file |
+| --- | --- |
+| Motor casing | [motor casing.3mf](motor%20casing.3mf) |
+| Armature core | [core.3mf](core.3mf) |
+| Commutator | [commutator.3mf](commutator.3mf) |
+
 ## Calculations
 
 - **Total winding count** — 4 coils × 25 turns = **100 turns** across the armature.
