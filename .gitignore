@@ -1,0 +1,15 @@
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.xdv
+
+# Original camera files
+*.[Mm][Oo][Vv]
+*.[Hh][Ee][Ii][Cc]
+
+Thumbs.db
+.DS_Store

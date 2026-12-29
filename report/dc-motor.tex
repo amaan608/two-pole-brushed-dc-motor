@@ -1,0 +1,87 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=19mm]{geometry}
+\usepackage{graphicx,xcolor,amsmath,tabularx,hyperref}
+\hypersetup{pdftitle={Two-Pole Brushed DC Motor},pdfsubject={Electrical Machines Course Project | Semester V}}
+\definecolor{ink}{HTML}{163344}
+\definecolor{accent}{HTML}{A34420}
+\definecolor{pale}{HTML}{EDF3F4}
+\renewcommand{\familydefault}{\sfdefault}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\newcommand{\heading}[2]{\color{ink}{\small\bfseries ELECTRICAL MACHINES COURSE PROJECT\hfill SEMESTER V\quad /\quad #1}\par
+{\color{accent}\rule{\linewidth}{1.2pt}}\par\vspace{3mm}
+{\fontsize{26}{30}\selectfont\bfseries #2\par}\vspace{1mm}}
+\newcommand{\sub}[1]{\par\vspace{3mm}{\color{accent}\large\bfseries #1\par}}
+\newcommand{\footline}[2]{\vfill\hrule\vspace{2mm}{\small DC MOTOR\quad /\quad #1\hfill #2\quad /\quad 02}}
+\newcommand{\panel}[1]{\par\begingroup\setlength{\fboxsep}{10pt}\colorbox{pale}{\parbox{\dimexpr\linewidth-20pt\relax}{#1}}\par\endgroup}
+\begin{document}
+\heading{01}{Two-Pole Brushed DC Motor}
+For our fifth-semester course project, we built a brushed DC motor and ran it with the shaft exposed and with a pair of spur gears fitted. The open frame lets us see how the windings, magnets and commutator work together.
+
+\vspace{3mm}
+\begin{minipage}[c]{.48\linewidth}
+\includegraphics[width=\linewidth]{../media/armature.jpg}
+\end{minipage}\hfill
+\begin{minipage}[c]{.47\linewidth}
+{\large\bfseries Build specifications}\par\medskip
+\renewcommand{\arraystretch}{1.48}
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\hline
+Field poles & 2 \\
+Magnets & 2 curved segments \\
+Armature & 4 coils \\
+Winding & 25 turns per coil \\
+Wire & 22-gauge enamelled copper \\
+DC setting & 12 V \\
+Current limit & 3 A \\
+\hline
+\end{tabularx}\par
+\medskip
+\small The two dark arcs face the rotor. Their shape identifies them as arc-segment magnets. The magnetic material and grade are unknown.
+\end{minipage}
+
+\sub{How the rotor keeps turning}
+The two fixed permanent magnets establish a field across the rotor. Current flows through the stationary wire contacts and the copper commutator into the armature coils. The field exerts forces on opposite sides of each energised coil, producing torque about the shaft.
+
+As the shaft turns, the contacts move from one commutator segment to the next. This switches the current in the windings so that the torque continues to act in the same direction.
+
+\sub{What the two runs show}
+\panel{\textbf{Bare shaft.} The exposed rotor spins between the magnets while the contacts stay fixed against the rotating commutator.\par\smallskip
+\textbf{With gears.} The large gear on the rotor shaft drives a smaller gear on an offset shaft. The second view shows both gears turning.}
+\footline{CONSTRUCTION}{01}
+\newpage
+\heading{02}{Windings, power and gearing}
+\sub{01\quad Winding count}
+We wound four coils on one armature. Counting every physical turn once gives
+\[
+ N_{\mathrm{total}}=4\times 25=\mathbf{100}\ \text{turns}.
+\]
+Each turn has two active sides in the usual coil model, giving $2\times100=200$ active conductor sides. The number of turns in a single current path depends on the winding connections.
+
+\sub{02\quad Electrical input}
+The supply was set to 12 V with a current limit of 3 A. These settings bound the input power.
+\[
+ P_{\mathrm{in}}=VI\leq 12\,\mathrm{V}\times 3\,\mathrm{A}=\mathbf{36}\,\mathrm{W}.
+\]
+The motor can draw less current, and the terminal voltage can fall when the supply limits current. To find actual input power we would need simultaneous voltage and current readings.
+
+\sub{03\quad Gear speed and direction}
+\begin{minipage}[t]{.485\linewidth}
+\vspace{0pt}\includegraphics[width=\linewidth]{../media/gears.jpg}\\
+\small\textbf{Drive end.} The large gear sits on the motor shaft. The small gear is on the right.
+\end{minipage}\hfill
+\begin{minipage}[t]{.485\linewidth}
+\vspace{0pt}\includegraphics[width=\linewidth]{../media/rear-bearing.jpg}\\
+\small\textbf{Rear end.} The central bearing supports the opposite end of the shaft.
+\end{minipage}
+
+\vspace{2mm}
+The large gear on the motor shaft has 36 teeth. The smaller gear has 12 teeth. For two meshing external gears, the same number of teeth pass the contact point each second.
+\[
+ \frac{n_{\mathrm{small}}}{n_{\mathrm{large}}}
+ =-\frac{Z_{\mathrm{large}}}{Z_{\mathrm{small}}}=-\frac{36}{12}=-3.
+\]
+\panel{\textbf{Interpretation.} One turn of the large gear produces exactly three turns of the small gear in the opposite direction. Ideally the small shaft delivers one third of the driving torque. Friction reduces the torque available under load.}
+\footline{CALCULATIONS}{02}
+\end{document}
