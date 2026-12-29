@@ -1,6 +1,6 @@
 # Two-Pole Brushed DC Motor
 
-**Electrical Machines Course Project | Semester V**  
+**Electrical Machines Course Project | Semester 5**  
 [Project report (PDF)](report/dc-motor.pdf) · [LaTeX source](report/dc-motor.tex)
 
 We built an open-frame DC motor to watch the armature and commutator work together. We first ran the motor with a bare shaft, then fitted a pair of spur gears to see how the second shaft changes speed and direction.
